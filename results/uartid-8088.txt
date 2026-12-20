@@ -1,0 +1,12 @@
+serial_board = ibm_pc_serial_8250
+3F8: scratch no, IIR with FIFO on 01, receive depth 1 -> 8250
+2F8: scratch no, IIR with FIFO on 01, receive depth 1 -> 8250
+
+serial_board = ibm_at_serial_16450
+3F8: scratch yes, IIR with FIFO on 01, receive depth 1 -> 16450
+2F8: scratch yes, IIR with FIFO on 01, receive depth 1 -> 16450
+
+serial_board = isa_serial_16550
+3F8: scratch yes, IIR with FIFO on C1, receive depth 16 -> 16550A
+2F8: scratch yes, IIR with FIFO on C1, receive depth 16 -> 16550A
+

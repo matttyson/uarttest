@@ -1,0 +1,74 @@
+
+===== 57600 baud
+waiting for uarttest on /dev/pts/10
+sent 48 bytes at once
+sent 48 bytes at once
+sent 48 bytes at once
+sending 32768 bytes in bulk
+sending 32768 bytes in bulk
+
+---- report from the guest ----
+uartnt: COM1 57600 baud, Windows 5.0.2195 Service Pack 4
+waiting for uarthost
+Speed
+  9600: 48 of 48 bytes from the host, 0 wrong                                  ok
+    first to last arrival 4.2 ms, want 30.0 to 52.0                            FAILED
+  9600: 48 of 48 bytes from the host, 0 wrong                                  ok
+    first to last arrival 4.2 ms, want 30.0 to 52.0                            FAILED
+  9600: 48 of 48 bytes from the host, 0 wrong                                  ok
+    first to last arrival 4.2 ms, want 30.0 to 52.0                            FAILED
+  9600: 512 bytes sent in 586.3 ms (586.3 to 586.3), 10.99 bit times each, want 9.7 to 10.5 FAILED
+  9600: 100 writes of one byte, 1.2 character times each                       ok
+  57600: 2048 bytes sent in 392.9 ms (392.9 to 392.9), 11.05 bit times each, want 9.7 to 10.5 FAILED
+  57600: 100 writes of one byte, 1.1 character times each                      ok
+Bulk: 32768 bytes from the host at 57600 baud
+  alone: 32768 bytes came, 0 breaks in the sequence                            ok
+    driver: 32768 in, overruns 0, queue full 0, CE_ 0                          ok
+    took 568 ms, 5689 ms at line speed                                         FAILED
+  while sending: 32768 bytes came, 0 breaks in the sequence                    ok
+    driver: 32768 in, overruns 0, queue full 0, CE_ 0                          ok
+    took 569 ms, 5689 ms at line speed                                         FAILED
+Stress: 57600 baud, 20 blocks of 2048 bytes
+  0 stalls; slowest block 392 ms, 356 ms at line speed                         ok
+  from the host 30 packets good, 0 lost                                        ok
+  driver: 964 in, 40992 out, overruns 0, queue full 0, framing 0, CE_ 0        ok
+RESULT: FAILED (7 failed)
+---- Linux side: 1281 packets good, 0 lost, 0 silences ----
+FAILED
+
+===== 115200 baud
+waiting for uarttest on /dev/pts/10
+sent 48 bytes at once
+sent 48 bytes at once
+sent 48 bytes at once
+sending 32768 bytes in bulk
+sending 32768 bytes in bulk
+
+---- report from the guest ----
+uartnt: COM1 115200 baud, Windows 5.0.2195 Service Pack 4
+waiting for uarthost
+Speed
+  9600: 48 of 48 bytes from the host, 0 wrong                                  ok
+    first to last arrival 4.2 ms, want 30.0 to 52.0                            FAILED
+  9600: 48 of 48 bytes from the host, 0 wrong                                  ok
+    first to last arrival 4.2 ms, want 30.0 to 52.0                            FAILED
+  9600: 48 of 48 bytes from the host, 0 wrong                                  ok
+    first to last arrival 4.2 ms, want 30.0 to 52.0                            FAILED
+  9600: 512 bytes sent in 586.3 ms (586.3 to 586.3), 10.99 bit times each, want 9.7 to 10.5 FAILED
+  9600: 100 writes of one byte, 1.1 character times each                       ok
+  115200: 2048 bytes sent in 197.7 ms (197.7 to 197.7), 11.12 bit times each, want 9.7 to 10.5 FAILED
+  115200: 100 writes of one byte, 1.1 character times each                     ok
+Bulk: 32768 bytes from the host at 115200 baud
+  alone: 32768 bytes came, 0 breaks in the sequence                            ok
+    driver: 32768 in, overruns 0, queue full 0, CE_ 0                          ok
+    took 284 ms, 2844 ms at line speed                                         FAILED
+  while sending: 32768 bytes came, 0 breaks in the sequence                    ok
+    driver: 32768 in, overruns 0, queue full 0, CE_ 0                          ok
+    took 284 ms, 2844 ms at line speed                                         FAILED
+Stress: 115200 baud, 20 blocks of 2048 bytes
+  0 stalls; slowest block 197 ms, 178 ms at line speed                         ok
+  from the host 20 packets good, 0 lost                                        ok
+  driver: 649 in, 40992 out, overruns 0, queue full 0, framing 0, CE_ 0        ok
+RESULT: FAILED (7 failed)
+---- Linux side: 1281 packets good, 0 lost, 0 silences ----
+FAILED

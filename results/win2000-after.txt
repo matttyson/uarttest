@@ -1,0 +1,74 @@
+
+===== 57600 baud
+waiting for uarttest on /dev/pts/11
+sent 48 bytes at once
+sent 48 bytes at once
+sent 48 bytes at once
+sending 32768 bytes in bulk
+sending 32768 bytes in bulk
+
+---- report from the guest ----
+uartnt: COM1 57600 baud, Windows 5.0.2195 Service Pack 4
+waiting for uarthost
+Speed
+  9600: 48 of 48 bytes from the host, 0 wrong                                  ok
+    first to last arrival 41.6 ms, want 30.0 to 52.0                           ok
+  9600: 48 of 48 bytes from the host, 0 wrong                                  ok
+    first to last arrival 41.6 ms, want 30.0 to 52.0                           ok
+  9600: 48 of 48 bytes from the host, 0 wrong                                  ok
+    first to last arrival 41.6 ms, want 30.0 to 52.0                           ok
+  9600: 512 bytes sent in 532.5 ms (532.5 to 532.5), 9.98 bit times each, want 9.7 to 10.5 ok
+  9600: 100 writes of one byte, 1.1 character times each                       ok
+  57600: 2048 bytes sent in 355.0 ms (355.0 to 355.0), 9.98 bit times each, want 9.7 to 10.5 ok
+  57600: 100 writes of one byte, 1.0 character times each                      ok
+Bulk: 32768 bytes from the host at 57600 baud
+  alone: 32768 bytes came, 0 breaks in the sequence                            ok
+    driver: 32768 in, overruns 0, queue full 0, CE_ 0                          ok
+    took 5678 ms, 5689 ms at line speed                                        ok
+  while sending: 32768 bytes came, 0 breaks in the sequence                    ok
+    driver: 32768 in, overruns 0, queue full 0, CE_ 0                          ok
+    took 5678 ms, 5689 ms at line speed                                        ok
+Stress: 57600 baud, 20 blocks of 2048 bytes
+  0 stalls; slowest block 354 ms, 356 ms at line speed                         ok
+  from the host 27 packets good, 0 lost                                        ok
+  driver: 866 in, 40992 out, overruns 0, queue full 0, framing 0, CE_ 0        ok
+RESULT: PASSED (0 failed)
+---- Linux side: 1281 packets good, 0 lost, 0 silences ----
+PASSED
+
+===== 115200 baud
+waiting for uarttest on /dev/pts/11
+sent 48 bytes at once
+sent 48 bytes at once
+sent 48 bytes at once
+sending 32768 bytes in bulk
+sending 32768 bytes in bulk
+
+---- report from the guest ----
+uartnt: COM1 115200 baud, Windows 5.0.2195 Service Pack 4
+waiting for uarthost
+Speed
+  9600: 48 of 48 bytes from the host, 0 wrong                                  ok
+    first to last arrival 41.6 ms, want 30.0 to 52.0                           ok
+  9600: 48 of 48 bytes from the host, 0 wrong                                  ok
+    first to last arrival 41.6 ms, want 30.0 to 52.0                           ok
+  9600: 48 of 48 bytes from the host, 0 wrong                                  ok
+    first to last arrival 41.6 ms, want 30.0 to 52.0                           ok
+  9600: 512 bytes sent in 532.5 ms (532.5 to 532.5), 9.98 bit times each, want 9.7 to 10.5 ok
+  9600: 100 writes of one byte, 1.0 character times each                       ok
+  115200: 2048 bytes sent in 177.5 ms (177.5 to 177.5), 9.98 bit times each, want 9.7 to 10.5 ok
+  115200: 100 writes of one byte, 1.0 character times each                     ok
+Bulk: 32768 bytes from the host at 115200 baud
+  alone: 32768 bytes came, 0 breaks in the sequence                            ok
+    driver: 32768 in, overruns 0, queue full 0, CE_ 0                          ok
+    took 2839 ms, 2844 ms at line speed                                        ok
+  while sending: 32768 bytes came, 0 breaks in the sequence                    ok
+    driver: 32768 in, overruns 0, queue full 0, CE_ 0                          ok
+    took 2839 ms, 2844 ms at line speed                                        ok
+Stress: 115200 baud, 20 blocks of 2048 bytes
+  0 stalls; slowest block 177 ms, 178 ms at line speed                         ok
+  from the host 20 packets good, 0 lost                                        ok
+  driver: 643 in, 40992 out, overruns 0, queue full 0, framing 0, CE_ 0        ok
+RESULT: PASSED (0 failed)
+---- Linux side: 1281 packets good, 0 lost, 0 silences ----
+PASSED

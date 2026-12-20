@@ -1,0 +1,446 @@
+waiting for uarttest on /dev/pts/12
+sent 48 bytes at once
+sent 48 bytes at once
+silence for 1 s: 1784 of the 2048 bytes of block 2 have come
+silence for 1 s: 984 of the 2048 bytes of block 3 have come
+silence for 1 s: 717 of the 2048 bytes of block 4 have come
+silence for 1 s: 1784 of the 2048 bytes of block 5 have come
+silence for 1 s: 717 of the 2048 bytes of block 6 have come
+silence for 1 s: 177 of the 2048 bytes of block 7 have come
+silence for 1 s: 1788 of the 2048 bytes of block 8 have come
+silence for 1 s: 1786 of the 2048 bytes of block 9 have come
+silence for 1 s: 177 of the 2048 bytes of block 11 have come
+silence for 1 s: 980 of the 2048 bytes of block 13 have come
+silence for 1 s: 181 of the 2048 bytes of block 14 have come
+silence for 1 s: 177 of the 2048 bytes of block 15 have come
+silence for 1 s: 1248 of the 2048 bytes of block 16 have come
+silence for 1 s: 717 of the 2048 bytes of block 17 have come
+silence for 1 s: 716 of the 2048 bytes of block 18 have come
+silence for 1 s: 716 of the 2048 bytes of block 21 have come
+
+---- report from the guest ----
+uarttest: COM2 57600 baud, Windows 3.10, standard mode, 286
+Chip checks (port 2F8h, 9600 8N1; one polling round takes 1.9 bit times)
+  FIFO off: 1 byte
+    transmit interrupts                          2, want 1   <-- WRONG
+    interrupt after                              3.1 bit times, want 0.0 to 4.9
+    all sent after                               12.2 bit times, want 9.5 to 14.9
+           90 us  W THR 61
+          218 us  R LSR 20  x5 until 1070 us
+          327 us  R IIR 02
+          544 us  R IIR 01  x4 until 1170 us
+         1274 us  R LSR 60
+         1388 us  R IIR 02
+         1506 us  R LSR 61  x14 until 4176 us
+         1616 us  R IIR 01  x14 until 4275 us
+    FAILED
+  FIFO off: 9 bytes
+    all sent after                               103.2 bit times, want 89.5 to 94.9   <-- WRONG
+           90 us  W THR 61
+          214 us  R LSR 20
+          324 us  W THR 62
+          448 us  R LSR 00  x9 until 1275 us
+         1378 us  R LSR 21
+         1490 us  W THR 63
+         1614 us  R LSR 01  x9 until 2441 us
+         2544 us  R LSR 23
+         2656 us  W THR 64
+         2780 us  R LSR 01  x9 until 3607 us
+         3709 us  R LSR 23
+         3822 us  W THR 65
+         3946 us  R LSR 01  x9 until 4773 us
+         4875 us  R LSR 23
+         4988 us  W THR 66
+         5112 us  R LSR 01  x9 until 5939 us
+         6042 us  R LSR 23
+         6154 us  W THR 67
+         6278 us  R LSR 01  x8 until 7003 us
+         7105 us  R LSR 03
+         7219 us  R LSR 21
+         7331 us  W THR 68
+         7455 us  R LSR 01  x9 until 8283 us
+         8385 us  R LSR 23
+         8497 us  W THR 69
+         8625 us  R LSR 01  x5 until 9462 us
+         8735 us  R IIR 01  x4 until 9357 us
+         9562 us  R IIR 02
+         9682 us  R LSR 23
+         9793 us  R IIR 01  x4 until 10430 us
+         9910 us  R LSR 21  x4 until 10535 us
+        10635 us  R IIR 02
+        10753 us  R LSR 63
+        10866 us  R IIR 01  x15 until 13740 us
+        10982 us  R LSR 61  x14 until 13642 us
+    FAILED
+  FIFO on: 1 byte
+    transmit interrupts                          2, want 1   <-- WRONG
+    interrupt after                              3.1 bit times, want 8.0 to 13.9   <-- WRONG
+    all sent after                               12.2 bit times, want 9.5 to 14.9
+           90 us  W THR 61
+          217 us  R LSR 20  x5 until 1070 us
+          327 us  R IIR C2
+          544 us  R IIR C1  x4 until 1170 us
+         1274 us  R LSR 60
+         1388 us  R IIR C2
+         1505 us  R LSR 61  x14 until 4176 us
+         1616 us  R IIR C1  x14 until 4275 us
+    FAILED
+  FIFO on: 5 bytes
+    transmit interrupts                          2, want 1   <-- WRONG
+    interrupt after                              47.4 bit times, want 39.0 to 44.9   <-- WRONG
+    all sent after                               58.7 bit times, want 49.5 to 54.9   <-- WRONG
+           90 us  W THR 61
+          215 us  W THR 62
+          341 us  W THR 63
+          466 us  W THR 64
+          590 us  W THR 65
+          719 us  R LSR 00  x4 until 1351 us
+          828 us  R IIR C1  x20 until 4735 us
+         1555 us  R LSR 01  x17 until 4839 us
+         4939 us  R IIR C2
+         5059 us  R LSR 21  x5 until 5901 us
+         5171 us  R IIR C1  x4 until 5797 us
+         6001 us  R IIR C2
+         6119 us  R LSR 61  x12 until 8384 us
+         6232 us  R IIR C1  x12 until 8484 us
+    FAILED
+  FIFO on: 16 bytes
+    transmit interrupts                          2, want 1   <-- WRONG
+    interrupt after                              170.4 bit times, want 149.0 to 154.9   <-- WRONG
+    all sent after                               181.7 bit times, want 159.5 to 164.9   <-- WRONG
+           89 us  W THR 61
+          214 us  W THR 62
+          340 us  W THR 63
+          465 us  W THR 64
+          590 us  W THR 65
+          715 us  W THR 66
+          840 us  W THR 67
+          966 us  W THR 68
+         1091 us  W THR 69
+         1216 us  W THR 6A
+         1341 us  W THR 6B
+         1466 us  W THR 6C
+         1592 us  W THR 6D
+         1717 us  W THR 6E
+         1842 us  W THR 6F
+         1968 us  W THR 70
+         2095 us  R LSR 01  x77 until 17658 us
+         2204 us  R IIR C1  x76 until 17554 us
+        17758 us  R IIR C2
+        17878 us  R LSR 21  x5 until 18720 us
+        17989 us  R IIR C1  x4 until 18615 us
+        18819 us  R IIR C2
+        18937 us  R LSR 61  x15 until 21814 us
+        19051 us  R IIR C1  x15 until 21913 us
+    FAILED
+  FIFO on: IIR after a write to the THR
+    IIR                                          02, want 01   <-- WRONG
+    LSR bit 5                                    20, want 00   <-- WRONG
+           85 us  W THR 78
+          205 us  R LSR 20  x11 until 1217 us
+         1317 us  R LSR 61
+         1429 us  W THR 79
+         1549 us  R IIR C2
+         1656 us  R LSR 21
+    FAILED
+  FIFO on: receive overruns
+    round 1: IIR                                 01, want 06   <-- WRONG
+      overrun bit                                02, want 02
+      IIR after reading the LSR                  01, want 01
+      overrun bit, second read                   00, want 00
+      bytes kept                                 16, want 16
+    round 2: IIR                                 01, want 06   <-- WRONG
+      overrun bit                                00, want 02   <-- WRONG
+      IIR after reading the LSR                  01, want 01
+      overrun bit, second read                   00, want 00
+      bytes kept                                 16, want 16
+    round 3: IIR                                 01, want 06   <-- WRONG
+      overrun bit                                00, want 02   <-- WRONG
+      IIR after reading the LSR                  01, want 01
+      overrun bit, second read                   00, want 00
+      bytes kept                                 16, want 16
+        18849 us  W THR 00
+        18972 us  W THR 01
+        19096 us  W THR 02
+        19219 us  W THR 03
+        25111 us  R IIR C1  x2 until 25326 us
+        25218 us  R LSR 63
+        25424 us  R LSR 61
+    FAILED
+  FIFO on: 48 bytes at once from the host
+    bytes received                               48, want 48
+    out of order                                 0, want 0
+    overruns                                     0, want 0
+    time per byte                                1.1 bit times, want 9.3 to 10.7   <-- WRONG
+           84 us  W THR 54
+         1518 us  R LSR 61  x48 until 7171 us
+         7291 us  R LSR 60  x118 until 19766 us
+    FAILED
+  FIFO on: 48 bytes at once from the host, read slowly
+    bytes received                               48, want 48
+    out of order                                 0, want 0
+    overruns                                     0, want 0
+    ok
+Stress: 57600 baud, 20 blocks of 2048 bytes, through COMM.DRV
+  STALL in block 1 (host streaming): 264 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 264; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+        329: 298, 0
+        329: 295, 0
+        329: 291, 0
+        329: 288, 0
+        329: 285, 0
+        329: 282, 0
+        329: 279, 0
+        329: 276, 0
+        329: 273, 0
+        329: 270, 0
+        384: 268, 0
+        384: 264, 0
+  STALL in block 2 (host only listening): 1064 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 1064; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+        165: 1100, 0
+        165: 1097, 0
+        165: 1093, 1
+        165: 1090, 0
+        165: 1087, 0
+        165: 1084, 0
+        165: 1081, 0
+        165: 1078, 0
+        165: 1075, 0
+        165: 1072, 0
+        165: 1069, 0
+        219: 1064, 1
+  STALL in block 3 (host streaming): 1331 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 1331; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+        110: 1371, 0
+        110: 1368, 0
+        110: 1364, 1
+        110: 1361, 0
+        110: 1358, 0
+        110: 1355, 0
+        110: 1352, 0
+        110: 1349, 0
+        110: 1346, 0
+        110: 1343, 0
+        110: 1340, 0
+        165: 1331, 0
+  STALL in block 4 (host only listening): 264 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 264; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+        330: 312, 0
+        330: 309, 0
+        330: 306, 0
+        330: 303, 0
+        330: 300, 0
+        330: 296, 1
+        330: 281, 0
+        330: 278, 0
+        330: 275, 0
+        330: 272, 0
+        330: 269, 0
+        385: 264, 0
+  STALL in block 5 (host streaming): 1331 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 1331; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+        110: 1365, 0
+        110: 1363, 0
+        110: 1360, 0
+        110: 1357, 0
+        110: 1354, 0
+        110: 1351, 0
+        110: 1348, 0
+        110: 1344, 1
+        110: 1341, 0
+        110: 1338, 0
+        110: 1335, 0
+        165: 1331, 0
+  STALL in block 6 (host only listening): 1871 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 1871; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+          0: 1908, 0
+          0: 1905, 0
+          0: 1901, 0
+          0: 1898, 0
+          0: 1895, 0
+          0: 1892, 0
+          0: 1889, 0
+          0: 1886, 0
+          0: 1883, 0
+          0: 1880, 0
+          0: 1876, 0
+         55: 1871, 0
+  STALL in block 7 (host streaming): 260 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 260; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+        330: 310, 0
+        330: 306, 1
+        330: 291, 0
+        330: 288, 0
+        330: 285, 0
+        330: 282, 0
+        330: 279, 0
+        330: 275, 0
+        330: 272, 0
+        330: 269, 0
+        330: 266, 0
+        385: 260, 0
+  STALL in block 8 (host only listening): 262 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 262; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+        330: 312, 0
+        330: 309, 0
+        330: 306, 0
+        330: 303, 0
+        330: 300, 0
+        330: 284, 0
+        330: 281, 0
+        330: 278, 0
+        330: 275, 0
+        330: 272, 0
+        330: 268, 0
+        385: 262, 0
+  STALL in block 10 (host only listening): 1871 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 1871; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+          0: 1904, 0
+          0: 1901, 0
+          0: 1898, 0
+          0: 1895, 0
+          0: 1892, 0
+          0: 1890, 0
+          0: 1887, 0
+          0: 1884, 0
+          0: 1881, 0
+          0: 1878, 0
+          0: 1875, 0
+         55: 1871, 0
+  STALL in block 12 (host only listening): 1068 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 1068; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+        165: 1103, 0
+        165: 1100, 0
+        165: 1097, 0
+        165: 1094, 0
+        165: 1091, 0
+        165: 1088, 0
+        165: 1085, 0
+        165: 1083, 0
+        165: 1080, 0
+        165: 1077, 0
+        165: 1074, 0
+        220: 1068, 0
+  STALL in block 13 (host streaming): 1867 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 1867; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+          0: 1903, 0
+          0: 1899, 0
+          0: 1896, 0
+          0: 1893, 0
+          0: 1890, 0
+          0: 1887, 0
+          0: 1884, 0
+          0: 1881, 0
+          0: 1877, 1
+          0: 1874, 0
+          0: 1871, 0
+         55: 1867, 0
+  STALL in block 14 (host only listening): 1871 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 1871; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+          0: 1907, 0
+          0: 1902, 0
+          0: 1899, 0
+          0: 1896, 0
+          0: 1893, 0
+          0: 1890, 0
+          0: 1888, 0
+          0: 1885, 0
+          0: 1882, 0
+          0: 1879, 0
+          0: 1876, 0
+         55: 1871, 0
+  STALL in block 15 (host streaming): 800 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 800; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+        220: 835, 0
+        220: 832, 0
+        220: 830, 0
+        220: 827, 0
+        220: 824, 0
+        220: 821, 0
+        220: 817, 0
+        220: 814, 0
+        220: 811, 0
+        220: 808, 0
+        220: 805, 0
+        275: 800, 0
+  STALL in block 16 (host only listening): 1331 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 1331; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+        109: 1367, 0
+        109: 1364, 0
+        109: 1360, 0
+        109: 1357, 0
+        109: 1354, 0
+        109: 1351, 0
+        109: 1348, 0
+        109: 1345, 0
+        109: 1342, 0
+        109: 1339, 0
+        109: 1336, 0
+        164: 1331, 0
+  STALL in block 17 (host streaming): 1332 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 1332; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+        110: 1368, 0
+        110: 1366, 0
+        110: 1361, 0
+        110: 1358, 0
+        110: 1355, 0
+        110: 1352, 0
+        110: 1349, 0
+        110: 1347, 0
+        110: 1344, 0
+        110: 1341, 0
+        110: 1338, 0
+        165: 1332, 0
+  STALL in block 20 (host only listening): 1332 of 2048 bytes not sent
+    IER 0D (transmit interrupt OFF)  IIR C1  LSR 60 (chip has nothing to send)  MCR 0B  MSR B0  PIC mask B0
+    COMSTAT status 00, in queue 0, out queue 1332; error flags in this block 0000
+    last changes of the out queue (ms since WriteComm: bytes left, bytes waiting to be read):
+        109: 1365, 0
+        109: 1362, 0
+        109: 1359, 0
+        109: 1356, 0
+        109: 1353, 0
+        109: 1350, 0
+        109: 1348, 0
+        109: 1345, 0
+        109: 1342, 0
+        109: 1339, 0
+        109: 1336, 0
+        164: 1332, 0
+  16 stalls; from the host 26 packets good, 0 lost; error flags 0000
+  slowest block without a stall 440 ms, 355 ms at line speed
+RESULT: FAILED (9 failed, 0 not run)
+---- Linux side: 706 packets good, 575 lost, 16 silences ----
+FAILED
+

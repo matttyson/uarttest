@@ -1,0 +1,69 @@
+waiting for uarttest on /dev/pts/11
+sent 48 bytes at once
+sent 48 bytes at once
+
+---- report from the guest ----
+uarttest: COM2 57600 baud, Windows 3.10, standard mode, 286
+Chip checks (port 2F8h, 9600 8N1; one polling round takes 1.9 bit times)
+  FIFO off: 1 byte
+    transmit interrupts                          1, want 1
+    interrupt after                              3.1 bit times, want 0.0 to 4.9
+    all sent after                               12.2 bit times, want 9.5 to 14.9
+    ok
+  FIFO off: 9 bytes
+    all sent after                               92.8 bit times, want 89.5 to 94.9
+    ok
+  FIFO on: 1 byte
+    transmit interrupts                          1, want 1
+    interrupt after                              11.0 bit times, want 8.0 to 13.9
+    all sent after                               12.2 bit times, want 9.5 to 14.9
+    ok
+  FIFO on: 5 bytes
+    transmit interrupts                          1, want 1
+    interrupt after                              43.5 bit times, want 39.0 to 44.9
+    all sent after                               52.7 bit times, want 49.5 to 54.9
+    ok
+  FIFO on: 16 bytes
+    transmit interrupts                          1, want 1
+    interrupt after                              152.7 bit times, want 149.0 to 154.9
+    all sent after                               162.0 bit times, want 159.5 to 164.9
+    ok
+  FIFO on: IIR after a write to the THR
+    IIR                                          01, want 01
+    LSR bit 5                                    00, want 00
+    ok
+  FIFO on: receive overruns
+    round 1: IIR                                 06, want 06
+      overrun bit                                02, want 02
+      IIR after reading the LSR                  01, want 01
+      overrun bit, second read                   00, want 00
+      bytes kept                                 16, want 16
+    round 2: IIR                                 06, want 06
+      overrun bit                                02, want 02
+      IIR after reading the LSR                  01, want 01
+      overrun bit, second read                   00, want 00
+      bytes kept                                 16, want 16
+    round 3: IIR                                 06, want 06
+      overrun bit                                02, want 02
+      IIR after reading the LSR                  01, want 01
+      overrun bit, second read                   00, want 00
+      bytes kept                                 16, want 16
+    ok
+  FIFO on: 48 bytes at once from the host
+    bytes received                               48, want 48
+    out of order                                 0, want 0
+    overruns                                     0, want 0
+    time per byte                                9.9 bit times, want 9.3 to 10.7
+    ok
+  FIFO on: 48 bytes at once from the host, read slowly
+    bytes received                               48, want 48
+    out of order                                 0, want 0
+    overruns                                     0, want 0
+    ok
+Stress: 57600 baud, 20 blocks of 2048 bytes, through COMM.DRV
+  0 stalls; from the host 30 packets good, 0 lost; error flags 0000
+  slowest block without a stall 495 ms, 355 ms at line speed
+RESULT: PASSED (0 failed, 0 not run)
+---- Linux side: 1281 packets good, 0 lost, 0 silences ----
+PASSED
+
